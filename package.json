@@ -1,0 +1,22 @@
+{
+  "name": "uav-store-crawl-product",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Crawler for collecting public DJI product data for UAV Store seed data.",
+  "scripts": {
+    "discover": "node src/discover-dji-urls.js",
+    "filter:uav-seed": "node src/filter-uav-products.js --input product-data/products.seed.generated.json --output product-data/products.seed.generated.uav.json",
+    "filter:uav-products": "node src/filter-uav-products.js --input product-data/products.json --output product-data/products.uav.json",
+    "normalize:specs": "node src/normalize-product-specs.js",
+    "import:products": "node src/import-products.js",
+    "import:dry": "node src/import-products.js --dry-run",
+    "crawl": "node src/crawl-dji.js",
+    "crawl:dry": "node src/crawl-dji.js --dry-run --skip-images"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.54.2"
+  }
+}

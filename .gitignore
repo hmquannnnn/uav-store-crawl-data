@@ -1,0 +1,10 @@
+node_modules/
+product-data/products.json
+product-data/products.uav.json
+product-data/products.uav.normalized.json
+product-data/products.seed.generated.json
+product-data/products.seed.generated.uav.json
+product-data/import-results.json
+product-data/import-results.normalized.json
+product-data/images/*
+!product-data/images/.gitkeep

@@ -1,0 +1,179 @@
+{
+  "camera_drone_v1": {
+    "category_id": 1,
+    "category_name": "Drone/UAV",
+    "label": "Camera Drone",
+    "groups": {
+      "aircraft": {
+        "label": "Máy bay",
+        "fields": {
+          "weight": { "label": "Trọng lượng", "required": true },
+          "dimensions": { "label": "Kích thước", "required": true },
+          "max_flight_time": { "label": "Thời gian bay tối đa", "required": true },
+          "max_transmission_distance": { "label": "Khoảng cách truyền tối đa", "required": true },
+          "max_speed": { "label": "Tốc độ bay tối đa", "required": false },
+          "max_takeoff_altitude": { "label": "Độ cao cất cánh tối đa", "required": false },
+          "max_wind_resistance": { "label": "Kháng gió tối đa", "required": false },
+          "gnss": { "label": "Hệ thống định vị", "required": false },
+          "operating_temperature": { "label": "Nhiệt độ hoạt động", "required": false }
+        }
+      },
+      "camera": {
+        "label": "Camera",
+        "fields": {
+          "sensor": { "label": "Cảm biến", "required": true },
+          "max_video_resolution": { "label": "Độ phân giải video tối đa", "required": true },
+          "lens": { "label": "Ống kính", "required": false },
+          "aperture": { "label": "Khẩu độ", "required": false },
+          "max_photo_resolution": { "label": "Độ phân giải ảnh tối đa", "required": false },
+          "photo_format": { "label": "Định dạng ảnh", "required": false },
+          "video_format": { "label": "Định dạng video", "required": false },
+          "digital_zoom": { "label": "Zoom kỹ thuật số", "required": false }
+        }
+      },
+      "gimbal": {
+        "label": "Gimbal",
+        "fields": {
+          "stabilization": { "label": "Chống rung", "required": true },
+          "mechanical_range": { "label": "Phạm vi cơ học", "required": false },
+          "controllable_range": { "label": "Phạm vi điều khiển", "required": false }
+        }
+      },
+      "sensing": {
+        "label": "Cảm biến",
+        "fields": {
+          "system": { "label": "Hệ thống cảm biến", "required": true },
+          "forward": { "label": "Phía trước", "required": false },
+          "backward": { "label": "Phía sau", "required": false },
+          "downward": { "label": "Hướng xuống", "required": false },
+          "operating_environment": { "label": "Môi trường hoạt động", "required": false }
+        }
+      },
+      "transmission": {
+        "label": "Truyền video",
+        "fields": {
+          "system": { "label": "Hệ thống truyền", "required": false },
+          "frequency": { "label": "Tần số", "required": false },
+          "live_view_quality": { "label": "Chất lượng live view", "required": false }
+        }
+      },
+      "battery": {
+        "label": "Pin",
+        "fields": {
+          "capacity": { "label": "Dung lượng pin", "required": true },
+          "charging_time": { "label": "Thời gian sạc", "required": false },
+          "battery_type": { "label": "Loại pin", "required": false }
+        }
+      },
+      "storage": {
+        "label": "Lưu trữ",
+        "fields": {
+          "internal_storage": { "label": "Bộ nhớ trong", "required": false },
+          "supported_sd_cards": { "label": "Thẻ nhớ hỗ trợ", "required": false }
+        }
+      }
+    }
+  },
+  "agriculture_uav_v1": {
+    "category_id": 2,
+    "category_name": "UAV nông nghiệp",
+    "label": "Agriculture UAV",
+    "groups": {
+      "aircraft": {
+        "label": "Máy bay",
+        "fields": {
+          "dimensions": { "label": "Kích thước", "required": true },
+          "weight": { "label": "Trọng lượng", "required": true },
+          "max_takeoff_weight": { "label": "Trọng lượng cất cánh tối đa", "required": true },
+          "rtk_gnss": { "label": "RTK/GNSS", "required": false },
+          "hovering_accuracy": { "label": "Độ chính xác lơ lửng", "required": false },
+          "max_wind_resistance": { "label": "Kháng gió tối đa", "required": false }
+        }
+      },
+      "spraying": {
+        "label": "Hệ thống phun",
+        "fields": {
+          "tank_capacity": { "label": "Dung tích bình phun", "required": true },
+          "max_flow_rate": { "label": "Lưu lượng phun tối đa", "required": true },
+          "spray_width": { "label": "Chiều rộng phun", "required": true },
+          "droplet_size": { "label": "Kích thước hạt phun", "required": false },
+          "nozzle_count": { "label": "Số vòi phun", "required": false },
+          "pump_type": { "label": "Loại bơm", "required": false }
+        }
+      },
+      "spreading": {
+        "label": "Hệ thống rải",
+        "fields": {
+          "tank_capacity": { "label": "Dung tích thùng rải", "required": false },
+          "payload": { "label": "Tải trọng rải", "required": false },
+          "material_diameter": { "label": "Đường kính vật liệu", "required": false },
+          "spreading_width": { "label": "Chiều rộng rải", "required": false }
+        }
+      },
+      "sensing": {
+        "label": "Radar và cảm biến",
+        "fields": {
+          "system": { "label": "Hệ thống cảm biến", "required": true },
+          "obstacle_detection_range": { "label": "Phạm vi tránh vật cản", "required": false },
+          "terrain_following": { "label": "Bám địa hình", "required": false }
+        }
+      },
+      "battery": {
+        "label": "Pin",
+        "fields": {
+          "model": { "label": "Model pin", "required": true },
+          "capacity": { "label": "Dung lượng pin", "required": true },
+          "voltage": { "label": "Điện áp pin", "required": true },
+          "weight": { "label": "Trọng lượng pin", "required": false }
+        }
+      },
+      "remote_controller": {
+        "label": "Bộ điều khiển",
+        "fields": {
+          "model": { "label": "Model", "required": false },
+          "screen": { "label": "Màn hình", "required": false },
+          "transmission_distance": { "label": "Khoảng cách truyền", "required": false }
+        }
+      }
+    }
+  },
+  "uav_accessory_v1": {
+    "category_id": 3,
+    "category_name": "Phụ kiện UAV",
+    "label": "UAV Accessory",
+    "groups": {
+      "accessory": {
+        "label": "Phụ kiện",
+        "fields": {
+          "type": { "label": "Loại phụ kiện", "required": true },
+          "compatible_models": { "label": "Dòng UAV tương thích", "required": true },
+          "main_function": { "label": "Công dụng chính", "required": true }
+        }
+      },
+      "physical": {
+        "label": "Vật lý",
+        "fields": {
+          "dimensions": { "label": "Kích thước", "required": false },
+          "weight": { "label": "Trọng lượng", "required": false },
+          "material": { "label": "Chất liệu", "required": false }
+        }
+      },
+      "power": {
+        "label": "Nguồn điện",
+        "fields": {
+          "capacity": { "label": "Dung lượng", "required": false },
+          "voltage": { "label": "Điện áp", "required": false },
+          "power": { "label": "Công suất", "required": false },
+          "charging_time": { "label": "Thời gian sạc", "required": false }
+        }
+      },
+      "package": {
+        "label": "Đóng gói",
+        "fields": {
+          "included_items": { "label": "Phụ kiện kèm theo", "required": false },
+          "quantity": { "label": "Số lượng", "required": false }
+        }
+      }
+    }
+  }
+}

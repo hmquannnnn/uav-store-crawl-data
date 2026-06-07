@@ -1,0 +1,26 @@
+[
+  {
+    "name": "DJI Mini 4 Pro",
+    "page_url": "https://www.dji.com/mini-4-pro",
+    "specs_url": "https://www.dji.com/mini-4-pro/specs",
+    "category_id": 1,
+    "price": 18990000,
+    "stock_quantity": 20
+  },
+  {
+    "name": "DJI Air 3S",
+    "page_url": "https://www.dji.com/air-3s",
+    "specs_url": "https://www.dji.com/air-3s/specs",
+    "category_id": 1,
+    "price": 27990000,
+    "stock_quantity": 15
+  },
+  {
+    "name": "DJI Avata 2",
+    "page_url": "https://www.dji.com/avata-2",
+    "specs_url": "https://www.dji.com/avata-2/specs",
+    "category_id": 1,
+    "price": 22990000,
+    "stock_quantity": 12
+  }
+]

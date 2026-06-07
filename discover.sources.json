@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://djivietnam.com.vn/collections/all",
+    "category_id": 1,
+    "stock_quantity": 10,
+    "verify_specs": false
+  },
+  {
+    "url": "https://djivietnam.com.vn/collections/all?page=2",
+    "category_id": 1,
+    "stock_quantity": 10,
+    "verify_specs": false
+  },
+  {
+    "url": "https://djivietnam.com.vn/collections/all?page=3",
+    "category_id": 1,
+    "stock_quantity": 10,
+    "verify_specs": false
+  }
+]
